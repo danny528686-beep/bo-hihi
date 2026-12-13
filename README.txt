@@ -1,0 +1,1 @@
+Review policy and confirm public support contact before publishing. Upload the five HTML files and style.css to a free static host you control. For example GitHub Pages public repository. Use the actual public index.html, terms.html and privacy.html URLs after checking them in a private browser. No hosting has been activated. Do not upload the application ZIP or secrets.
